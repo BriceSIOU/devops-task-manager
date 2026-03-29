@@ -1,0 +1,14 @@
+# Global directive
+global:
+  # The scrape interval
+  scrape_interval: 15s
+
+scrape_configs:
+  # Declare the job name
+  - job_name: 'node_webapp_backend'
+    static_configs:
+      - targets:
+        - '10.0.0.1:9100'
+        - '10.0.0.2:9100'
+        - '10.0.0.3:9100'
+        - 'localhost:9100'
